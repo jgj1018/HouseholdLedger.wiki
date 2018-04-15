@@ -1,21 +1,22 @@
-Goals 
+## Goals 
 
 우리가 모바일에서 사용할 수 있는 복식부기가계부 만들기
 
-Technique
+## Technique
 
-(1) Python(Django)
-(2) Docker
-(3) Mysql
-(4) (Swagger)
+- Python(Django)
+- Docker
+- Postgresql
+- Vue.js
+- (Swagger)
 
 
-Coding Rules.
+## Coding Rules.
 
 코딩규약: pep-8
 개행코드: LF
 
-Operation Rules.
+## Operation Rules.
 
 1, 풀리퀘스트 시 리뷰 하는 사람이 쉽게 알아볼 수 있도록 정리하기.
 2, 리뷰 꼼꼼히 하기.
